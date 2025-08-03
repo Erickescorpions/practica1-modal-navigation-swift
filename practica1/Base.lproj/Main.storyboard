@@ -23,7 +23,7 @@
                                     <constraint firstAttribute="height" constant="626" id="1BU-RV-6ZB"/>
                                 </constraints>
                                 <prototypes>
-                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" rowHeight="100" id="9Xu-Rw-fyc" customClass="PokemonCell" customModule="practica1" customModuleProvider="target">
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" reuseIdentifier="PokemonCell" rowHeight="100" id="9Xu-Rw-fyc" customClass="PokemonCell" customModule="practica1" customModuleProvider="target">
                                         <rect key="frame" x="0.0" y="50" width="363" height="100"/>
                                         <autoresizingMask key="autoresizingMask"/>
                                         <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="9Xu-Rw-fyc" id="yM8-Vc-lxL">
@@ -36,20 +36,24 @@
                                                         <constraint firstAttribute="width" constant="158" id="oN2-Ud-7BX"/>
                                                     </constraints>
                                                 </imageView>
-                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VdO-Lv-LXF">
-                                                    <rect key="frame" x="183" y="39.666666666666664" width="42" height="21"/>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontForContentSizeCategory="YES" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VdO-Lv-LXF">
+                                                    <rect key="frame" x="193" y="40" width="100" height="20"/>
+                                                    <constraints>
+                                                        <constraint firstAttribute="width" constant="100" id="FbW-eZ-uR5"/>
+                                                    </constraints>
                                                     <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                                     <nil key="textColor"/>
                                                     <nil key="highlightedColor"/>
                                                 </label>
                                             </subviews>
                                             <constraints>
-                                                <constraint firstItem="hWi-rJ-wOc" firstAttribute="top" secondItem="yM8-Vc-lxL" secondAttribute="top" constant="5" id="42d-tG-iAW"/>
-                                                <constraint firstItem="VdO-Lv-LXF" firstAttribute="centerY" secondItem="yM8-Vc-lxL" secondAttribute="centerY" id="7L1-iC-Em5"/>
-                                                <constraint firstAttribute="bottom" secondItem="hWi-rJ-wOc" secondAttribute="bottom" constant="5" id="P5c-X3-v3w"/>
-                                                <constraint firstAttribute="trailing" secondItem="VdO-Lv-LXF" secondAttribute="trailing" constant="138" id="PrK-iz-Ebm"/>
-                                                <constraint firstItem="hWi-rJ-wOc" firstAttribute="leading" secondItem="yM8-Vc-lxL" secondAttribute="leading" constant="5" id="iGn-AB-uEc"/>
-                                                <constraint firstItem="VdO-Lv-LXF" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="hWi-rJ-wOc" secondAttribute="trailing" constant="8" symbolic="YES" id="mms-bs-8MB"/>
+                                                <constraint firstItem="hWi-rJ-wOc" firstAttribute="centerY" secondItem="yM8-Vc-lxL" secondAttribute="centerY" id="57W-Qh-7tc"/>
+                                                <constraint firstItem="hWi-rJ-wOc" firstAttribute="top" secondItem="yM8-Vc-lxL" secondAttribute="topMargin" constant="-6" id="AQA-Zd-csu"/>
+                                                <constraint firstItem="VdO-Lv-LXF" firstAttribute="centerY" secondItem="yM8-Vc-lxL" secondAttribute="centerY" id="Adg-Ab-LYr"/>
+                                                <constraint firstItem="VdO-Lv-LXF" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="hWi-rJ-wOc" secondAttribute="trailing" constant="8" symbolic="YES" id="WBG-VH-Css"/>
+                                                <constraint firstItem="VdO-Lv-LXF" firstAttribute="leading" secondItem="hWi-rJ-wOc" secondAttribute="trailing" constant="30" id="esf-HN-Du8"/>
+                                                <constraint firstItem="VdO-Lv-LXF" firstAttribute="top" secondItem="yM8-Vc-lxL" secondAttribute="topMargin" constant="29" id="su0-JH-vMd"/>
+                                                <constraint firstItem="hWi-rJ-wOc" firstAttribute="leading" secondItem="yM8-Vc-lxL" secondAttribute="leadingMargin" constant="-15" id="uWL-ru-3M2"/>
                                             </constraints>
                                         </tableViewCellContentView>
                                         <connections>
