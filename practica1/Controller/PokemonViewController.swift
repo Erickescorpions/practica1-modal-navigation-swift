@@ -23,6 +23,22 @@ extension PokemonViewController: UITableViewDataSource, UITableViewDelegate {
     }
     
     func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
-        return UITableViewCell()
+        let cell = tableView.dequeueReusableCell(withIdentifier: "PokemonCell", for: indexPath)
+        as! PokemonCell
+        
+        let pokemon = data.getPokemon(at: indexPath.row)
+        
+        // vemos si es par o impar
+        let isOdd = indexPath.row % 2 == 0
+        
+        cell.pokemonLabel.text = pokemon.name
+        cell.pokemonImage.image = UIImage(named: "\(pokemon.imageId)")
+        cell.backgroundColor = isOdd ? .systemBackground : .systemGray6
+        
+        return cell
+    }
+    
+    func tableView(_ tableView: UITableView, heightForRowAt indexPath: IndexPath) -> CGFloat {
+        return 100
     }
 }
