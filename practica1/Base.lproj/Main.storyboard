@@ -22,6 +22,42 @@
                                 <constraints>
                                     <constraint firstAttribute="height" constant="626" id="1BU-RV-6ZB"/>
                                 </constraints>
+                                <prototypes>
+                                    <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" rowHeight="100" id="9Xu-Rw-fyc" customClass="PokemonCell" customModule="practica1" customModuleProvider="target">
+                                        <rect key="frame" x="0.0" y="50" width="363" height="100"/>
+                                        <autoresizingMask key="autoresizingMask"/>
+                                        <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="9Xu-Rw-fyc" id="yM8-Vc-lxL">
+                                            <rect key="frame" x="0.0" y="0.0" width="363" height="100"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <subviews>
+                                                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="hWi-rJ-wOc">
+                                                    <rect key="frame" x="5" y="5" width="158" height="90"/>
+                                                    <constraints>
+                                                        <constraint firstAttribute="width" constant="158" id="oN2-Ud-7BX"/>
+                                                    </constraints>
+                                                </imageView>
+                                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VdO-Lv-LXF">
+                                                    <rect key="frame" x="183" y="39.666666666666664" width="42" height="21"/>
+                                                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                    <nil key="textColor"/>
+                                                    <nil key="highlightedColor"/>
+                                                </label>
+                                            </subviews>
+                                            <constraints>
+                                                <constraint firstItem="hWi-rJ-wOc" firstAttribute="top" secondItem="yM8-Vc-lxL" secondAttribute="top" constant="5" id="42d-tG-iAW"/>
+                                                <constraint firstItem="VdO-Lv-LXF" firstAttribute="centerY" secondItem="yM8-Vc-lxL" secondAttribute="centerY" id="7L1-iC-Em5"/>
+                                                <constraint firstAttribute="bottom" secondItem="hWi-rJ-wOc" secondAttribute="bottom" constant="5" id="P5c-X3-v3w"/>
+                                                <constraint firstAttribute="trailing" secondItem="VdO-Lv-LXF" secondAttribute="trailing" constant="138" id="PrK-iz-Ebm"/>
+                                                <constraint firstItem="hWi-rJ-wOc" firstAttribute="leading" secondItem="yM8-Vc-lxL" secondAttribute="leading" constant="5" id="iGn-AB-uEc"/>
+                                                <constraint firstItem="VdO-Lv-LXF" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="hWi-rJ-wOc" secondAttribute="trailing" constant="8" symbolic="YES" id="mms-bs-8MB"/>
+                                            </constraints>
+                                        </tableViewCellContentView>
+                                        <connections>
+                                            <outlet property="pokemonImage" destination="hWi-rJ-wOc" id="eVN-hD-f4W"/>
+                                            <outlet property="pokemonLabel" destination="VdO-Lv-LXF" id="Mra-DH-AHa"/>
+                                        </connections>
+                                    </tableViewCell>
+                                </prototypes>
                                 <connections>
                                     <outlet property="dataSource" destination="BYZ-38-t0r" id="cFx-AE-ADt"/>
                                     <outlet property="delegate" destination="BYZ-38-t0r" id="KMB-1S-p0e"/>
@@ -43,7 +79,7 @@
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="6" y="-2"/>
+            <point key="canvasLocation" x="5.343511450381679" y="-2.1126760563380285"/>
         </scene>
     </scenes>
     <resources>
