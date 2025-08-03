@@ -8,36 +8,38 @@
 class PokemonDataManager {
     private var pokemons : [Pokemon] = []
     
-    let pokemonDictionary: [Int: String] = [
-        0: "Wartortle",
-        1: "Bulbasaur",
-        2: "Blastoise",
-        3: "Butterfree",
-        4: "Ivysaur",
-        5: "Jigglypuff",
-        6: "Charmander",
-        7: "Meowth",
-        8: "Alakazam",
-        9: "Pidgeotto",
-        10: "Raichu",
-        11: "Rattata",
-        12: "Vaporeon",
-        13: "Jynx",
-        14: "Venusaur",
-        15: "Vulpix",
-        16: "Slowbro",
-        17: "Seel",
-        18: "Fearow",
-        19: "Wigglytuff",
-        20: "Scyther",
-        21: "Golduck",
-        22: "Lapras",
-        23: "Sandshrew"
-    ];
+    let pokemonDictionary: [Int: (name: String, ability: String, move: String)] = [
+        0: ("Wartortle", "Torrent", "Water Gun"),
+        1: ("Bulbasaur", "Overgrow", "Vine Whip"),
+        2: ("Blastoise", "Torrent", "Hydro Pump"),
+        3: ("Butterfree", "Compound Eyes", "Gust"),
+        4: ("Ivysaur", "Overgrow", "Razor Leaf"),
+        5: ("Jigglypuff", "Cute Charm", "Sing"),
+        6: ("Charmander", "Blaze", "Flamethrower"),
+        7: ("Meowth", "Pickup", "Scratch"),
+        8: ("Alakazam", "Synchronize", "Psychic"),
+        9: ("Pidgeotto", "Keen Eye", "Gust"),
+        10: ("Raichu", "Static", "Thunderbolt"),
+        11: ("Rattata", "Run Away", "Tackle"),
+        12: ("Vaporeon", "Water Absorb", "Surf"),
+        13: ("Jynx", "Oblivious", "Ice Punch"),
+        14: ("Venusaur", "Overgrow", "Solar Beam"),
+        15: ("Vulpix", "Flash Fire", "Ember"),
+        16: ("Slowbro", "Own Tempo", "Confusion"),
+        17: ("Seel", "Thick Fat", "Aurora Beam"),
+        18: ("Fearow", "Keen Eye", "Drill Peck"),
+        19: ("Wigglytuff", "Cute Charm", "Double Slap"),
+        20: ("Scyther", "Swarm", "Slash"),
+        21: ("Golduck", "Damp", "Psychic"),
+        22: ("Lapras", "Water Absorb", "Ice Beam"),
+        23: ("Sandshrew", "Sand Veil", "Scratch")
+    ]
+
     
     func fetch() {
-        for pokemon in pokemonDictionary {
-            pokemons.append(Pokemon(imageId : pokemon.key, name : pokemon.value))
+        for (key, value) in pokemonDictionary {
+            let pokemon = Pokemon(imageId: key, name: value.name, ability: value.ability, move: value.move)
+            pokemons.append(pokemon)
         }
     }
     

@@ -8,4 +8,6 @@
 struct Pokemon {
     let imageId: Int
     let name: String
+    let ability: String
+    let move: String
 }
