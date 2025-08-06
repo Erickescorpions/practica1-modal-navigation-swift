@@ -28,6 +28,10 @@ class ModalViewController: UIViewController {
         pokemonImageView.layer.borderColor = UIColor.systemGray5.cgColor
     }
     
+    @IBAction func handleClick(_ sender: Any) {
+        self.dismiss(animated: true, completion: nil)
+    }
+    
     override func viewWillAppear(_ animated: Bool) {
         super.viewWillAppear(animated)
         if let pokemon = pokemon {
