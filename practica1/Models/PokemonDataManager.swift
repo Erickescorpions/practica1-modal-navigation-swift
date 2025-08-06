@@ -8,35 +8,32 @@
 class PokemonDataManager {
     private var pokemons : [Pokemon] = []
     
-    
     let pokemonDictionary: [Int: (name: String, ability: String, move: String, types: [String])] = [
-        0: ("Wartortle", "Torrent", "Water Gun", ["Water"]),
-        1: ("Bulbasaur", "Overgrow", "Vine Whip", ["Grass", "Poison"]),
-        2: ("Blastoise", "Torrent", "Hydro Pump", ["Water"]),
-        3: ("Butterfree", "Compound Eyes", "Gust", ["Bug", "Flying"]),
-        4: ("Ivysaur", "Overgrow", "Razor Leaf", ["Grass", "Poison"]),
-        5: ("Jigglypuff", "Cute Charm", "Sing", ["Normal", "Fairy"]),
-        6: ("Charmander", "Blaze", "Flamethrower", ["Fire"]),
-        7: ("Meowth", "Pickup", "Scratch", ["Normal"]),
-        8: ("Alakazam", "Synchronize", "Psychic", ["Psychic"]),
-        9: ("Pidgeotto", "Keen Eye", "Gust", ["Normal", "Flying"]),
-        10: ("Raichu", "Static", "Thunderbolt", ["Electric"]),
-        11: ("Rattata", "Run Away", "Tackle", ["Normal"]),
-        12: ("Vaporeon", "Water Absorb", "Surf", ["Water"]),
-        13: ("Jynx", "Oblivious", "Ice Punch", ["Ice", "Psychic"]),
-        14: ("Venusaur", "Overgrow", "Solar Beam", ["Grass", "Poison"]),
-        15: ("Vulpix", "Flash Fire", "Ember", ["Fire"]),
-        16: ("Slowbro", "Own Tempo", "Confusion", ["Water", "Psychic"]),
-        17: ("Seel", "Thick Fat", "Aurora Beam", ["Water"]),
-        18: ("Fearow", "Keen Eye", "Drill Peck", ["Normal", "Flying"]),
-        19: ("Wigglytuff", "Cute Charm", "Double Slap", ["Normal", "Fairy"]),
-        20: ("Scyther", "Swarm", "Slash", ["Bug", "Flying"]),
-        21: ("Golduck", "Damp", "Psychic", ["Water"]),
-        22: ("Lapras", "Water Absorb", "Ice Beam", ["Water", "Ice"]),
-        23: ("Sandshrew", "Sand Veil", "Scratch", ["Ground"])
+        0: ("Wartortle", "Torrente", "Pistola Agua", ["Water"]),
+        1: ("Bulbasaur", "Espesura", "Látigo Cepa", ["Grass", "Poison"]),
+        2: ("Blastoise", "Torrente", "Hidrobomba", ["Water"]),
+        3: ("Butterfree", "Ojo Compuesto", "Tornado", ["Bug", "Flying"]),
+        4: ("Ivysaur", "Espesura", "Hoja Afilada", ["Grass", "Poison"]),
+        5: ("Jigglypuff", "Gran Encanto", "Canto", ["Normal", "Fairy"]),
+        6: ("Charmander", "Mar Llamas", "Lanzallamas", ["Fire"]),
+        7: ("Meowth", "Recogida", "Arañazo", ["Normal"]),
+        8: ("Alakazam", "Sincronía", "Psíquico", ["Psychic"]),
+        9: ("Pidgeotto", "Vista Lince", "Tornado", ["Normal", "Flying"]),
+        10: ("Raichu", "Electricidad Estática", "Rayo", ["Electric"]),
+        11: ("Rattata", "Fuga", "Placaje", ["Normal"]),
+        12: ("Vaporeon", "Absorbe Agua", "Surf", ["Water"]),
+        13: ("Jynx", "Despiste", "Puño Hielo", ["Ice", "Psychic"]),
+        14: ("Venusaur", "Espesura", "Rayo Solar", ["Grass", "Poison"]),
+        15: ("Vulpix", "Absorbe Fuego", "Ascuas", ["Fire"]),
+        16: ("Slowbro", "Ritmo Propio", "Confusión", ["Water", "Psychic"]),
+        17: ("Seel", "Sebo", "Rayo Aurora", ["Water"]),
+        18: ("Fearow", "Vista Lince", "Pico Taladro", ["Normal", "Flying"]),
+        19: ("Wigglytuff", "Gran Encanto", "Doble Bofetón", ["Normal", "Fairy"]),
+        20: ("Scyther", "Enjambre", "Cuchillada", ["Bug", "Flying"]),
+        21: ("Golduck", "Humedad", "Psíquico", ["Water"]),
+        22: ("Lapras", "Absorbe Agua", "Rayo Hielo", ["Water", "Ice"]),
+        23: ("Sandshrew", "Velo Arena", "Arañazo", ["Ground"])
     ]
-
-
     
     func fetch() {
         for (key, value) in pokemonDictionary {
