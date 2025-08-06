@@ -12,6 +12,8 @@ class ModalViewController: UIViewController {
     @IBOutlet weak var pokemonCardView: UIView!
     @IBOutlet weak var pokemonImageView: UIImageView!
     @IBOutlet weak var pokemonNameLabel: UILabel!
+    @IBOutlet weak var pokemonAbilityLabel: UILabel!
+    @IBOutlet weak var pokemonMovementLabel: UILabel!
     
     var pokemon: Pokemon?
     
@@ -32,6 +34,8 @@ class ModalViewController: UIViewController {
             print("Pokemon \(pokemon.name)")
             pokemonNameLabel.text = pokemon.name
             pokemonImageView.image = UIImage(named: String(describing: pokemon.imageId))
+            pokemonAbilityLabel.text = pokemon.ability
+            pokemonMovementLabel.text = pokemon.move
             
             if let first = pokemon.types.first {
                 pokemonCardView.backgroundColor = colorForType(first).withAlphaComponent(0.5)
