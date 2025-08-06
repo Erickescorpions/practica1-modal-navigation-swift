@@ -10,4 +10,5 @@ struct Pokemon {
     let name: String
     let ability: String
     let move: String
+    let types: [String]
 }
