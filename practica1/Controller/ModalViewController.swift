@@ -22,10 +22,10 @@ class ModalViewController: UIViewController {
         
         pokemonCardView.layer.cornerRadius = 12
         pokemonCardView.layer.borderWidth = 10
-        pokemonCardView.layer.borderColor = UIColor.systemGray6.cgColor
+        pokemonCardView.layer.borderColor = UIColor.silver.cgColor
         
         pokemonImageView.layer.borderWidth = 4
-        pokemonImageView.layer.borderColor = UIColor.systemGray6.cgColor
+        pokemonImageView.layer.borderColor = UIColor.silver.cgColor
     }
     
     @IBAction func handleClick(_ sender: Any) {
