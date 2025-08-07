@@ -42,26 +42,26 @@ class ModalViewController: UIViewController {
             pokemonMovementLabel.text = pokemon.move
             
             if let first = pokemon.types.first {
-                pokemonCardView.backgroundColor = colorForType(first).withAlphaComponent(0.3)
+                pokemonCardView.backgroundColor = colorForType(first)
             }
         }
     }
     
     private func colorForType(_ type: String) -> UIColor {
         switch type.lowercased() {
-        case "fire": return UIColor.systemRed
-        case "water": return UIColor.systemBlue
-        case "grass": return UIColor.systemGreen
-        case "electric": return UIColor.systemYellow
-        case "psychic": return UIColor.systemPurple
-        case "ice": return UIColor.cyan
-        case "flying": return UIColor.systemTeal
-        case "bug": return UIColor.systemMint
-        case "poison": return UIColor.systemIndigo
-        case "fairy": return UIColor.systemPink
-        case "normal": return UIColor.lightGray
-        case "ground": return UIColor.brown
-        default: return UIColor.gray
+        case "fire": return UIColor.redFire
+        case "water": return UIColor.blueWater
+        case "grass": return UIColor.greenGrass
+        case "electric": return UIColor.electric
+        case "psychic": return UIColor.psychic
+        case "ice": return UIColor.ice
+        case "flying": return UIColor.flying
+        case "bug": return UIColor.bug
+        case "poison": return UIColor.poison
+        case "fairy": return UIColor.fairy
+        case "normal": return UIColor.normal
+        case "ground": return UIColor.ground
+        default: return UIColor.normal
         }
     }
 }
