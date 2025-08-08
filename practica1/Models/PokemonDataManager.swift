@@ -36,7 +36,9 @@ class PokemonDataManager {
     ]
     
     func fetch() {
-        for (key, value) in pokemonDictionary {
+        let dictSorted = pokemonDictionary.sorted(by: {$0.key < $1.key})
+        
+        for (key, value) in dictSorted {
             let pokemon = Pokemon(imageId: key, name: value.name, ability: value.ability, move: value.move, types: value.types)
             pokemons.append(pokemon)
         }

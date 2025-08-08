@@ -34,7 +34,7 @@ extension PokemonViewController: UITableViewDataSource, UITableViewDelegate {
         as! PokemonCell
         
         let pokemon = data.getPokemon(at: indexPath.row)
-        
+        print("Pokemon (\(pokemon.imageId)) \(pokemon.name) Row: \(indexPath.row) Index \(indexPath)")
         // vemos si es par o impar
         let isOdd = indexPath.row % 2 == 0
         
