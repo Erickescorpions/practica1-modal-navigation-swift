@@ -10,6 +10,7 @@ import UIKit
 class ModalViewController: UIViewController {
     
     @IBOutlet weak var pokemonCardView: UIView!
+    @IBOutlet weak var background: UIView!
     @IBOutlet weak var pokemonImageView: UIImageView!
     @IBOutlet weak var pokemonNameLabel: UILabel!
     @IBOutlet weak var pokemonAbilityLabel: UILabel!
@@ -19,6 +20,9 @@ class ModalViewController: UIViewController {
     
     override func viewDidLoad() {
         super.viewDidLoad()
+        
+        background.layer.cornerRadius = 12
+        background.backgroundColor = UIColor.white
         
         pokemonCardView.layer.cornerRadius = 12
         pokemonCardView.layer.borderWidth = 10
@@ -42,7 +46,7 @@ class ModalViewController: UIViewController {
             pokemonMovementLabel.text = pokemon.move
             
             if let first = pokemon.types.first {
-                pokemonCardView.backgroundColor = colorForType(first)
+                pokemonCardView.backgroundColor = colorForType(first).withAlphaComponent(0.3)
             }
         }
     }
